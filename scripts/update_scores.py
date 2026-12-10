@@ -21,6 +21,79 @@ team's schedule page first (site, neutral, scrimmage check) before they are adde
 Python 3.9+ standard library only.
 """
 import argparse, base64, datetime as dt, json, os, re, sys, time, uuid
+# --- BEGIN MaxPreps page data (mp_next, 2026-12-10) ---
+def _mp_nd_match(html):
+    import re as _re, json as _json
+    m = _re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', html, _re.S)
+    if m: return m
+    class _M:
+        def __init__(s, t): s.t = t
+        def group(s, i=0): return s.t
+    try: d = mp_next_data(html)
+    except Exception: d = None
+    return _M(_json.dumps(d)) if d else None
+
+def mp_next_data(html):
+    import re, json
+    m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', html, re.S)
+    if m:
+        try: return json.loads(m.group(1))
+        except Exception: pass
+    dec, parts, pos = json.JSONDecoder(), [], 0
+    while True:
+        i = html.find('__next_f.push(', pos)
+        if i < 0: break
+        pos = i + 14
+        try: arg, end = dec.raw_decode(html, pos)
+        except Exception: continue
+        pos = end
+        if isinstance(arg, list) and len(arg) > 1 and arg[0] == 1 and isinstance(arg[1], str): parts.append(arg[1])
+    if not parts: return None
+    b = ''.join(parts).encode('utf-8'); rows = {}; p = 0; n = len(b)
+    while p < n:
+        c = b.find(b':', p)
+        if c < 0: break
+        rid = b[p:c].decode('ascii', 'replace'); q = c + 1
+        if b[q:q+1] == b'T':
+            k = b.find(b',', q)
+            try: ln = int(b[q+1:k], 16)
+            except Exception: break
+            rows[rid] = b[k+1:k+1+ln].decode('utf-8', 'replace'); p = k + 1 + ln; continue
+        e = b.find(b'\n', q); e = n if e < 0 else e
+        raw = b[q:e]; p = e + 1
+        if raw[:1] in (b'[', b'{', b'"') or raw[:1].isdigit() or raw[:4] in (b'null', b'true') or raw[:5] == b'false':
+            try: rows[rid] = json.loads(raw.decode('utf-8', 'replace'))
+            except Exception: pass
+    def find(o, d=0):
+        if d > 8: return None
+        if isinstance(o, dict):
+            if isinstance(o.get('pageProps'), dict): return o['pageProps']
+            for v in o.values():
+                r = find(v, d + 1)
+                if r is not None: return r
+        elif isinstance(o, list):
+            for v in o:
+                r = find(v, d + 1)
+                if r is not None: return r
+        return None
+    best = None
+    for v in rows.values():
+        if isinstance(v, (list, dict)):
+            r = find(v)
+            if r is not None and (best is None or len(r) > len(best)): best = r
+    if best is None: return None
+    ref = re.compile(r'^\$([0-9a-f]+)$')
+    def res(o, d=0):
+        if isinstance(o, str):
+            mm = ref.match(o)
+            if mm and mm.group(1) in rows and d < 6:
+                v = rows[mm.group(1)]; return res(v, d + 1) if not isinstance(v, str) else v
+            return o
+        if isinstance(o, list): return [res(x, d) for x in o]
+        if isinstance(o, dict): return {k: res(v, d) for k, v in o.items()}
+        return o
+    return {"props": {"pageProps": res(best)}}
+# --- END MaxPreps page data ---
 import urllib.request, urllib.error
 from zoneinfo import ZoneInfo
 
@@ -177,7 +250,7 @@ def parse_scores_page(html, date):
     return "ok", finals, info
 
 def next_data(html):
-    m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', html, re.S)
+    m = _mp_nd_match(html)
     return json.loads(m.group(1))["props"]["pageProps"] if m else None
 
 def team_page_contests(pp, owner):
