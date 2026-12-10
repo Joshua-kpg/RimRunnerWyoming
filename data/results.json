@@ -1,4 +1,17 @@
 {
  "about": "RimRunnerWyoming 2026-27 finals ledger, written by scripts/update_scores.py. Keyed by MaxPreps contest id. homeMp/awayMp are MaxPreps team ids. state: applied | unlisted (one team not in our list; counts for records only) | pending (final between listed teams with no scheduled game yet; awaiting team-page check) | ignored.",
- "finals": {}
+ "finals": {
+  "33da59da-7a64-4efd-a47b-76ac42e56542": {
+   "awayMp": "98a8c840-8fb8-4a51-a08f-df4993374325",
+   "awayScore": 70,
+   "date": "2026-12-10",
+   "forfeit": false,
+   "homeMp": "01947b26-0cf4-49df-ac1f-5ac53604b986",
+   "homeScore": 34,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
+   "winner": "away"
+  }
+ }
 }
