@@ -1,6 +1,19 @@
 {
  "about": "RimRunnerWyoming 2026-27 finals ledger, written by scripts/update_scores.py. Keyed by MaxPreps contest id. homeMp/awayMp are MaxPreps team ids. state: applied | unlisted (one team not in our list; counts for records only) | pending (final between listed teams with no scheduled game yet; awaiting team-page check) | ignored.",
  "finals": {
+  "1cc02c45-e745-4b44-9730-43fc3c6aedd9": {
+   "awayMp": "2642447c-64ef-4f53-91f7-2f06d01a0536",
+   "awayScore": 60,
+   "date": "2026-12-10",
+   "forfeit": false,
+   "gameId": "wy26-0004",
+   "homeMp": "60d91b42-d0b2-46b1-aed9-7b0110a20683",
+   "homeScore": 31,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "away"
+  },
   "33da59da-7a64-4efd-a47b-76ac42e56542": {
    "awayMp": "98a8c840-8fb8-4a51-a08f-df4993374325",
    "awayScore": 70,
@@ -8,6 +21,55 @@
    "forfeit": false,
    "homeMp": "01947b26-0cf4-49df-ac1f-5ac53604b986",
    "homeScore": 34,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
+   "winner": "away"
+  },
+  "379d8db5-2e83-4bdc-bd3f-7ac85b076ecd": {
+   "awayMp": "aa58ac13-d802-4826-853d-d04500f8e8f2",
+   "awayScore": 64,
+   "date": "2026-12-10",
+   "forfeit": false,
+   "homeMp": "7a25e7fd-40d8-455b-a8c9-7867b63e0878",
+   "homeScore": 73,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
+   "winner": "home"
+  },
+  "4f0fc0d4-03c3-4e88-b592-58cae3a14171": {
+   "awayMp": "8a815481-ea93-411a-adfb-90b9ae40aedf",
+   "awayScore": 61,
+   "date": "2026-12-10",
+   "forfeit": false,
+   "gameId": "wy26-0006",
+   "homeMp": "73729b0e-a519-4784-90f2-37e2d37ae265",
+   "homeScore": 25,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "away"
+  },
+  "e5f01a63-8073-4b1d-add1-c64e8c63c69b": {
+   "awayMp": "f39b7c5c-d36c-4b90-a6a6-41b4c1d0e256",
+   "awayScore": 64,
+   "date": "2026-12-10",
+   "forfeit": false,
+   "homeMp": "e155bcd1-1f39-42a3-b45e-58583e9dfdb1",
+   "homeScore": 75,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
+   "winner": "home"
+  },
+  "e95b4056-81a6-40d4-a4fb-0b49d2d1aa51": {
+   "awayMp": "b721be7a-1999-4fb6-a874-bdca7a312b87",
+   "awayScore": 47,
+   "date": "2026-12-10",
+   "forfeit": false,
+   "homeMp": "50ee21d6-8b89-4f3e-bac2-4124a53504c3",
+   "homeScore": 40,
    "neutral": null,
    "source": "scores-page",
    "state": "unlisted",
