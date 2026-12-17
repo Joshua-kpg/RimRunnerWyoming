@@ -273,6 +273,21 @@
    "state": "applied",
    "winner": "away"
   },
+  "4b7c4eab-1fc3-473b-b795-ce3c92012766": {
+   "awayMp": "3503ebd8-0c4f-41f1-a10b-f97748f0ebf8",
+   "awayScore": 16,
+   "date": "2026-12-15",
+   "forfeit": false,
+   "gameId": "wy26-x014",
+   "gameType": "non-conference",
+   "homeMp": "e85d9c85-ff4a-421e-aafa-858208855cb5",
+   "homeScore": 56,
+   "neutral": false,
+   "source": "scores-page",
+   "state": "applied",
+   "verified": true,
+   "winner": "home"
+  },
   "4d575313-3c12-401b-b610-e77d251d11c1": {
    "awayMp": "569535d6-73e9-4c83-9234-aadcf6af0510",
    "awayScore": 42,
