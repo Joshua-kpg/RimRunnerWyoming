@@ -98,6 +98,21 @@
    "state": "applied",
    "winner": "away"
   },
+  "1d5055ed-3acc-4956-95df-ed54979a7d26": {
+   "awayMp": "eac70e95-c1a9-4288-a54c-924df2fb93d1",
+   "awayScore": 62,
+   "date": "2026-12-17",
+   "forfeit": false,
+   "gameId": "wy26-x018",
+   "gameType": "tournament",
+   "homeMp": "60d91b42-d0b2-46b1-aed9-7b0110a20683",
+   "homeScore": 50,
+   "neutral": true,
+   "source": "scores-page",
+   "state": "applied",
+   "verified": true,
+   "winner": "away"
+  },
   "1db53187-d7a8-48fb-9fd8-f9af19aedb8f": {
    "awayMp": "d1b8ebd7-9dbe-42bf-bc2e-972e5d2ac1d2",
    "awayScore": 39,
@@ -829,6 +844,21 @@
    "state": "unlisted",
    "winner": "home"
   },
+  "bd6d09ad-2a96-4aeb-9edc-f631702ce5ae": {
+   "awayMp": "6c63c516-f6a0-4c13-80c5-e1916524cc31",
+   "awayScore": 32,
+   "date": "2026-12-17",
+   "forfeit": false,
+   "gameId": "wy26-x019",
+   "gameType": "tournament",
+   "homeMp": "e155bcd1-1f39-42a3-b45e-58583e9dfdb1",
+   "homeScore": 53,
+   "neutral": false,
+   "source": "scores-page",
+   "state": "applied",
+   "verified": true,
+   "winner": "home"
+  },
   "c5524813-1206-46e7-9de5-248538770324": {
    "awayMp": "001393ea-2648-404b-8205-6e19ac70a214",
    "awayScore": 39,
@@ -917,6 +947,18 @@
    "state": "applied",
    "verified": true,
    "winner": "away"
+  },
+  "daea4a55-1fc1-408e-9371-cf7600b57c7a": {
+   "awayMp": "d1b8ebd7-9dbe-42bf-bc2e-972e5d2ac1d2",
+   "awayScore": 55,
+   "date": "2026-12-17",
+   "forfeit": false,
+   "homeMp": "aa58ac13-d802-4826-853d-d04500f8e8f2",
+   "homeScore": 73,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
+   "winner": "home"
   },
   "dbf39327-caf2-47d5-8cab-92fefc50e076": {
    "awayMp": "8fc3b434-fdc1-40fd-89df-3730778abf5e",
@@ -1069,6 +1111,21 @@
    "source": "scores-page",
    "state": "unlisted",
    "winner": "away"
+  },
+  "f6b4f1fa-67fc-4d76-807a-92a1b3702dfa": {
+   "awayMp": "d1b8ebd7-9dbe-42bf-bc2e-972e5d2ac1d2",
+   "awayScore": 63,
+   "date": "2026-12-17",
+   "forfeit": false,
+   "gameId": "wy26-x020",
+   "gameType": "non-conference",
+   "homeMp": "726f1ab9-5487-4f10-a7be-dd723d9e8d54",
+   "homeScore": 71,
+   "neutral": true,
+   "source": "scores-page",
+   "state": "applied",
+   "verified": true,
+   "winner": "home"
   },
   "f9266c5d-0f02-4035-99a7-6b4922c6cf97": {
    "awayMp": "bc1888a5-4dbe-4920-8cef-ffe20ac578ef",
